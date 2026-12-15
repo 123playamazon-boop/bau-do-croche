@@ -15,9 +15,10 @@ fbq('init','1423018695826952');fbq('track','PageView');
 </script>
 <noscript></noscript><style id="priceCirc">
 .now{position:relative;display:inline-block}
-.now>.circ{position:absolute;left:-13%;top:-22%;width:126%;height:150%;overflow:visible;pointer-events:none;z-index:2}
-.now>.circ path{fill:none;stroke:var(--terra);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;animation:drawPriceCirc 5s ease-in-out infinite}
-@keyframes drawPriceCirc{0%{stroke-dashoffset:100}22%{stroke-dashoffset:0}80%{stroke-dashoffset:0}100%{stroke-dashoffset:100}}
+.now>.circ{position:absolute;left:-13%;top:-22%;width:126%;height:150%;overflow:visible;pointer-events:none;z-index:2;transform-origin:center;animation:circPulse 1.8s ease-in-out infinite}
+.now>.circ path{fill:none;stroke:var(--terra);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:0;animation:drawPriceCirc 4s ease-in-out infinite}
+@keyframes drawPriceCirc{0%{stroke-dashoffset:100}25%{stroke-dashoffset:0}90%{stroke-dashoffset:0}100%{stroke-dashoffset:100}}
+@keyframes circPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
 </style><style id="recebeCss">#recebeGrid{justify-items:center}#recebeGrid .step{text-align:center}#recebeGrid .step .ico{margin-left:auto;margin-right:auto}</style></head><body><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1423018695826952&amp;ev=PageView&amp;noscript=1">
 
 <!-- ===== MICROSOFT CLARITY (TROCAR ytin1l4xnh pelo ID do projeto novo) ===== -->
