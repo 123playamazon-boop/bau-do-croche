@@ -18,7 +18,7 @@ fbq('init','1423018695826952');fbq('track','PageView');
 .now>.circ{position:absolute;left:-13%;top:-22%;width:126%;height:150%;overflow:visible;pointer-events:none;z-index:2}
 .now>.circ path{fill:none;stroke:var(--terra);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;animation:drawPriceCirc 5s ease-in-out infinite}
 @keyframes drawPriceCirc{0%{stroke-dashoffset:100}22%{stroke-dashoffset:0}80%{stroke-dashoffset:0}100%{stroke-dashoffset:100}}
-</style></head><body><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1423018695826952&amp;ev=PageView&amp;noscript=1">
+</style><style id="recebeCss">#recebeGrid{justify-items:center}#recebeGrid .step{text-align:center}#recebeGrid .step .ico{margin-left:auto;margin-right:auto}</style></head><body><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1423018695826952&amp;ev=PageView&amp;noscript=1">
 
 <!-- ===== MICROSOFT CLARITY (TROCAR ytin1l4xnh pelo ID do projeto novo) ===== -->
 <script type="text/javascript">
@@ -311,9 +311,9 @@ section[id]{scroll-margin-top:72px}
   <div style="margin-bottom:20px">
     <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px">
       <label for="crPc" style="font-weight:700;color:var(--ink)">Peças que você vende por mês</label>
-      <span id="crPcV" style="font-weight:800;color:var(--terra);font-size:1.15rem">8</span>
+      <span id="crPcV" style="font-weight:800;color:var(--terra);font-size:1.15rem">25</span>
     </div>
-    <input id="crPc" type="range" min="2" max="40" step="1" value="8" style="width:100%;accent-color:var(--terra)">
+    <input id="crPc" type="range" min="2" max="40" step="1" value="25" style="width:100%;accent-color:var(--terra)">
   </div>
   <div style="margin-bottom:22px">
     <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px">
@@ -331,12 +331,12 @@ section[id]{scroll-margin-top:72px}
       <div style="font-size:.82rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.03em">Por ano</div>
       <div id="crAno" style="font-size:1.9rem;font-weight:900;color:var(--terra-d);line-height:1.1;margin-top:4px">R$ 7.680</div>
     </div>
-  </div>
+  </div><p class="center" style="margin:12px 0 0;font-weight:800;color:var(--terra-d)">💰 Lucro médio por peça: <span id="crMarg">R$ 72</span> <span style="font-weight:600;color:var(--muted);font-size:.85rem">(já tirando o material)</span></p>
   <p class="muted center" style="margin:14px 0 0;font-size:.82rem">Valores ilustrativos. O material custa cerca de R$5 a R$10 por peça. Sua renda depende da sua dedicação — não prometemos renda.</p>
 </div>
 <p class="center" style="margin-top:22px"><a class="cta" href="#planos">QUERO COMEÇAR A VENDER →</a></p>
 </div>
-<script>(function(){function f(n){return 'R$ '+n.toLocaleString('pt-BR');}function u(){var pc=+document.getElementById('crPc').value,pr=+document.getElementById('crPr').value;document.getElementById('crPcV').textContent=pc;document.getElementById('crPrV').textContent='R$ '+pr;document.getElementById('crMes').textContent=f(pc*pr);document.getElementById('crAno').textContent=f(pc*pr*12);}document.getElementById('crPc').addEventListener('input',u);document.getElementById('crPr').addEventListener('input',u);u();})();</script>
+<script>(function(){function f(n){return 'R$ '+Math.round(n).toLocaleString('pt-BR');}var pc=document.getElementById('crPc'),pr=document.getElementById('crPr');function u(){var p=+pc.value,v=+pr.value;document.getElementById('crPcV').textContent=p;document.getElementById('crPrV').textContent='R$ '+v;document.getElementById('crMes').textContent=f(p*v);document.getElementById('crAno').textContent=f(p*v*12);var m=document.getElementById('crMarg');if(m)m.textContent='R$ '+Math.max(0,v-8);}pc.addEventListener('input',u);pr.addEventListener('input',u);u();})();</script>
 </section>
 
 <section><div class="wrap">
@@ -374,8 +374,8 @@ section[id]{scroll-margin-top:72px}
 <div class="card" style="border:1px solid var(--line);border-radius:14px;padding:16px 16px;text-align:center;background:#fff"><div style="font-size:1.7rem">💬</div><div style="font-weight:800;color:var(--terra-d);margin-top:4px">WhatsApp</div><div class="muted" style="font-size:.82rem;margin-top:2px">Status e conversa direta</div></div>
 <div class="card" style="border:1px solid var(--line);border-radius:14px;padding:16px 16px;text-align:center;background:#fff"><div style="font-size:1.7rem">🏫</div><div style="font-weight:800;color:var(--terra-d);margin-top:4px">Grupos</div><div class="muted" style="font-size:.82rem;margin-top:2px">Escola, condomínio e amigos</div></div>
 <div class="card" style="border:1px solid var(--line);border-radius:14px;padding:16px 16px;text-align:center;background:#fff"><div style="font-size:1.7rem">🔁</div><div style="font-weight:800;color:var(--terra-d);margin-top:4px">Boca a boca</div><div class="muted" style="font-size:.82rem;margin-top:2px">Uma compra, ama e indica</div></div>
-</div>
-<div style="max-width:720px;margin:20px auto 0;background:var(--gold-soft);border-radius:14px;padding:18px 22px;text-align:center;color:var(--ink)"><b>🎂 Dica de ouro:</b> faça <b>lembrancinhas de aniversário</b> — é um nicho que sai em volume (uma festa = dezenas de peças).</div>
+<div class="card" style="border:1px solid var(--line);border-radius:14px;padding:16px 16px;text-align:center;background:#fff"><div style="font-size:1.7rem">🏪</div><div style="font-weight:800;color:var(--terra-d);margin-top:4px">Lojas físicas</div><div class="muted" style="font-size:.82rem;margin-top:2px">Parceria e consignação</div></div><div class="card" style="border:1px solid var(--line);border-radius:14px;padding:16px 16px;text-align:center;background:#fff"><div style="font-size:1.7rem">⛪</div><div style="font-weight:800;color:var(--terra-d);margin-top:4px">Igreja</div><div class="muted" style="font-size:.82rem;margin-top:2px">Bazar e grupos da comunidade</div></div></div>
+<div style="max-width:720px;margin:20px auto 0;background:var(--gold-soft);border-radius:14px;padding:18px 22px;text-align:center;color:var(--ink)"><b><b>🎂 Dica de ouro:</b> faça <b>lembrancinhas de aniversário e de recém-nascido</b> (chá de bebê, maternidade) — nichos que saem em <b>volume</b> (uma festa = dezenas de peças).</b> faça <b>lembrancinhas de aniversário</b> — é um nicho que sai em volume (uma festa = dezenas de peças).</div>
 <p class="muted center" style="font-size:.85rem;margin:14px auto 0">Venda orgânica, sem anúncio: uma cliente compra, ama e indica pra próxima.</p>
 <p class="center" style="margin-top:20px"><a class="cta" href="#planos">QUERO COMEÇAR A VENDER →</a></p>
 </div></section>
@@ -484,14 +484,14 @@ section[id]{scroll-margin-top:72px}
 
 <section><div class="wrap">
 <div class="guar">
-<div class="seal">🛡️</div>
+<div class="seal"><img src="/garantia-selo.png" alt="Garantia de 100% de satisfação" style="width:112px;height:auto;display:block;margin:0 auto"></div>
 <span class="eyebrow" style="color:#FFE7B0">Garantia do Primeiro Bichinho</span>
 <h2>Ou você faz seu 1º amigurumi num fim de semana, ou é de graça</h2>
 <p style="max-width:580px;margin:12px auto 0">Siga o <b>Guia de Pontos Ilustrado</b> e uma receita de iniciante por 7 dias. Se não conseguir fazer seu primeiro bichinho, me manda uma mensagem: devolvo <b>100% do seu dinheiro</b> <b>E você ainda fica com as 10.000 receitas e todos os bônus</b>. Ou o Baú funciona pra você, ou a compra sai de graça. O risco é 100% meu.</p>
 </div>
 </div></section>
 
-<section style="background:#fff"><div class="wrap center">
+<section style="background:#fff"><div class="wrap center" id="recebeGrid">
 <span class="eyebrow">Entrega imediata</span>
 <h2>Como você recebe (na hora)</h2>
 <div class="grid g4" style="margin-top:26px">
